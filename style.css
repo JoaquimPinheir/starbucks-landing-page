@@ -153,7 +153,7 @@ button:hover {
    }
 
    .rectangle {
-    position: fixed;
+    position: relative;
     width: 215px;
     height: 115px;
     background-color: #22cc3d;
@@ -254,3 +254,53 @@ butta {
     bottom: 7%;
     right:2%;
 }
+
+
+/* NOTEBOOKS MENORES */
+@media (max-width: 1366px) {
+      .COPAO {
+    width: 80%;
+  }.imagetext p {
+    width: 80%;
+  }
+    .caixatexto {
+    width: 500px;
+  }
+  }
+
+
+/* CELULAR */
+@media (max-width: 768px) {
+
+  body {
+    padding: 20px;
+  }
+
+  .conteudo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .imagem {
+    justify-content: center;
+  }
+
+  .COPAO {
+    width: 70%;
+  }
+
+  .imagetext {
+    position: static;
+    margin-top: 20px;
+  }
+
+  .ice {
+    position: static;
+    width: 90%;
+    margin: auto;
+  }
+}
+
+
+
+
