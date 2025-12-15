@@ -1,0 +1,256 @@
+/*
+Seletor (quem eu quero estilizar)
+Propriedade: o que vou alterar)
+Valor: (o valor que vou usar)
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/*MUITO IMPORTANTE !!!!!
+   USAR EM TODO CODGIO PARA EMPRESIONAR O CHEFE!!!!!!!!*/
+
+body {
+    /*espacamento */
+    padding-top: 10px;
+    padding-left: 50px;
+    padding-right: 100px;
+}
+
+
+.conteudo {
+    width: 100%;
+    display: flex;
+    /* deixa tudo que esta dentro um do lado do outro */
+    align-items: center;
+    /*onde alinhar os itens*/
+    justify-content: space-between;
+    /*espaco entre os itens*/
+}
+
+.caixatexto {
+
+    margin-top: -140px;
+    width: 600px;
+    position: relative;
+}
+
+h1 {
+    color: #333;
+    font-size: 60px;
+    /* tamanho da fonte */
+    font-weight: bold;
+    /* negrito */
+}
+
+span {
+    color: darkgreen;
+    font-size: 80px;
+    font-weight: 900;
+}
+
+p {
+    font-size: 30px;
+}
+
+button {
+
+    font-size: 20px;
+    background-color: rgb(76, 130, 201);
+    /*cor de fundo */
+    color: white;
+    /*cor da letra */
+    border-radius: 40px;
+    /*borda arredondada */
+    border: none;
+    /* sem borda */
+    padding: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+    /*muda o cursor quando passa por cima */
+    transition: 0. 5s;
+    /*transicao suave */
+}
+
+button:hover {
+    /*efeito quando passa o mouse por cima */
+    background-color: rgb(5, 66, 5);
+}
+
+.imagem {
+    width: 650px;
+    display: flex;
+    /* deixa tudo que esta dentro um do lado do outro */
+    justify-content: flex-end;
+    /*alinha a image  a direita */
+    
+}
+
+.coffe {
+    width: 110px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+}
+
+.imgmenu {
+    width: 60px;  
+    cursor: pointer;/*muda o cursor quando passa por cima */
+    margin-top: 110px; /* a distancia do topo */
+    transition: 0.5s;/*tempo para a acao acontecer */
+}
+
+.imgmenu:hover {
+    /*efeito quando passa o mouse por cima */
+    transform: translateY(-30px);
+}
+
+.COPAO {
+  max-width: 100%; /* A imagem não será maior que a largura do seu contêiner pai */
+  height: auto;
+}
+
+.circulov {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(33, 204, 61);
+    position: absolute; /* Permite posicionar o círculo em relação à tela */
+    top: 0;
+    left: 0;
+    clip-path: circle(600px at right 800px); /* Define a forma circular */
+    z-index: -1; /* Coloca o círculo atrás do conteúdo */
+}
+
+#caixainfo  {
+    
+     margin-top: 20px;
+   top: 100%; left: 0%;
+   font-size:14px ;
+   position: absolute;
+  
+}
+
+#caixainfo p  {
+    background-color:rgb(167, 238, 185);
+    margin-top: 10px;
+    font-size: 20px;
+    border-radius: 40px;
+       padding: 10px;
+    margin-top: 20px;
+    /*muda o cursor quando passa por cima */
+    transition: 0, 5s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    
+}
+   .butao {
+    position: relative;
+   }
+
+   .rectangle {
+    position: fixed;
+    width: 215px;
+    height: 115px;
+    background-color: #22cc3d;
+    position: absolute; /* Permite posicionar o círculo em relação à tela */
+    bottom: 0px;
+    left: 43%;   
+    z-index: -1; /* Coloca o círculo atrás do conteúdo */
+     margin-top: 10px;
+    font-size: 20px;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+       padding: 10px;
+    margin-top: 20px;
+    /*muda o cursor quando passa por cima */
+    transition: 0, 5s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+   }
+
+   .btv {
+    width: 33%;
+    height: 35%;
+    background-color: #22cc3d;
+    position: absolute; /* Permite posicionar o círculo em relação à tela */
+    top: 15%;
+    z-index: -1; /* Coloca o círculo atrás do conteúdo */
+     margin-top: 10px;
+    font-size: 20px;
+    border-radius: 40px;
+       padding: 10px;
+    margin-top: 20px;
+    /*muda o cursor quando passa por cima */
+    transition: 0, 5s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+   }
+.imagetext {
+    position: absolute;
+    bottom: 19%;
+    right: 9%;
+   color: rgb(0, 0, 0);
+    font-size: 100px;
+    font-weight: 900;
+}
+
+/* TRANSIÇÃO SUAVE TIPO CAPCUT NO COPÃO */
+.COPAO {
+    transition: all 0.5s ease;
+}
+
+.COPAO.animate {
+    transform: scale(1.08);
+    opacity: 0.4;
+}
+
+/* TRANSIÇÃO SUAVE DO TEXTO */
+.imagetext p {
+    transition: all 0.5s ease;
+}
+
+.imagetext.animate p {
+    opacity: 0;
+    transform: translateY(-20px);
+}
+
+/* TRANSIÇÃO SUAVE DO FUNDO */
+.pd,
+.circulov,
+.rectangle,
+.btv {
+    transition: background-color 0.6s ease;
+}
+
+
+butta {
+    position: absolute;
+    bottom: 19%;
+    right:1%;
+    font-size: 20px;
+    background-color: rgb(0, 0, 0);
+    /*cor de fundo */
+    color: rgb(255, 241, 241);
+    /*cor da letra */
+    border-radius: 10px;
+    /*borda arredondada */
+    border:#9c0d0d;
+    /* sem borda */
+    padding: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+    /*muda o cursor quando passa por cima */
+    transition: 0, 5s;
+    /*transicao suave */
+}
+
+.ice {
+    font-size: 20px;
+    width: 25%;
+    position: absolute;
+    bottom: 7%;
+    right:2%;
+}
